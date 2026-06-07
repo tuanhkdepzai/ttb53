@@ -1,0 +1,13 @@
+{
+  "name": "du-doan-b52",
+  "version": "1.0.0",
+  "description": "API dự đoán kết quả B52",
+  "main": "ttb52.js",
+  "scripts": {
+    "start": "node ttb52.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.0",
+    "express": "^4.19.0"
+  }
+}
